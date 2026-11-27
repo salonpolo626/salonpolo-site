@@ -75,10 +75,10 @@ SERVICES = [
         "lead": "Shear work is what we're known for: short, medium and long cuts tailored to your head shape and the way your hair grows.",
         "body": [
             "Every men's haircut at Salon Polo starts with a conversation: how you wear your hair, how much time you spend styling it, and how you want it to grow out. From there we build the shape with clippers, scissors or both, cut to your head shape and growth pattern rather than a one-size template.",
-            "We cut every length. Short, clean cuts. Medium-length cuts with texture and movement. Longer styles, cut dry so we can see exactly how your hair falls. We also do undercuts, and quick neckline cleanups to keep a cut sharp between visits.",
+            "We cut every length. Short, clean cuts. Medium-length cuts with texture and movement. Longer styles, with a wash included. We also do undercuts, and quick neckline cleanups to keep a cut sharp between visits.",
             "Every cut is finished with Kevin Murphy products, and we'll show you how to recreate the look at home with what you actually need.",
         ],
-        "menu": ["Short haircut", "Medium length dry cut", "Long dry cut", "Undercut", "Neckline cleanup", "Fringe / face framing only"],
+        "menu": ["Short haircut", "Medium length dry cut", "Long haircut &amp; wash", "Undercut", "Neckline cleanup", "Fringe / face framing only"],
         "who": ["alexis", "amber", "colette"],
         "who_note": {"colette": "Short &amp; medium cuts", "amber": "Her favorite: mullets &amp; textured men’s cuts"},
         "photos": ["scissor", "waves", "mullet"],
@@ -96,7 +96,7 @@ SERVICES = [
             "A good flow is built with scissors, not clippers. We cut layers so the length sits right, texturize to take out bulk, and shape it around the way your hair grows, so it falls into place on its own and grows out well between visits.",
             "Alexis, Amber and Colette all cut flows. For long layered cuts, book Alexis or Amber.",
         ],
-        "menu": ["Medium length dry cut", "Long dry cut"],
+        "menu": ["Medium length dry cut", "Long haircut &amp; wash"],
         "who": ["alexis", "amber", "colette"],
         "who_note": {"amber": "Cuts every length", "alexis": "Cuts every length", "colette": "Flows &amp; medium-length cuts"},
         "photos": ["flow", "scissor", "wavy"],
@@ -188,7 +188,7 @@ SERVICES = [
             "From short cuts and pixies to textured and longer styles, we cut to your hair's natural movement, then finish with Kevin Murphy products and show you how to recreate the look at home.",
             "Amber and Alexis cut every length. Colette cuts women's short hair only. For a wash, cut and blow-dry, book with Alexis: she's the only one on the team who offers it.",
         ],
-        "menu": ["Women's short haircut", "Women's medium length haircut", "Women's long haircut", "Fringe / face framing only", "Wash, cut &amp; blow-dry"],
+        "menu": ["Women's short haircut", "Women's medium length haircut", "Long haircut &amp; wash", "Fringe / face framing only", "Wash, cut &amp; blow-dry"],
         "who": ["alexis", "amber", "colette"],
         "who_note": {"alexis": "The only one who does wash, cut &amp; blow-dry", "amber": "Cuts every length", "colette": "Short cuts only"},
         "photos": ["pixie", "crop"],
@@ -199,13 +199,13 @@ LISTED = [s for s in SERVICES if not s.get("unlisted")]
 
 # The full menu (names only, no prices)
 MENU = [
-    ("The Cut", "Haircuts", ["Short haircut", "Skin fade", "Medium length dry cut", "Long dry cut", "Undercut",
+    ("The Cut", "Haircuts", ["Short haircut", "Skin fade", "Medium length dry cut", "Long haircut &amp; wash", "Undercut",
                              "Neckline cleanup", "Fringe / face framing only", "Child's haircut, 10 &amp; under"],
      ["mens-haircuts", "flow-haircuts", "skin-fades"]),
     ("The Groom", "Barbering", ["Traditional hot towel shave", "Hot towel head shave",
                                 "Hot towel premium goatee / beard sculpting", "Express goatee / beard sculpting"],
      ["hot-towel-shaves", "beard-trims"]),
-    ("Her Cut", "Women's haircuts", ["Women's short haircut", "Women's medium length haircut", "Women's long haircut",
+    ("Her Cut", "Women's haircuts", ["Women's short haircut", "Women's medium length haircut", "Long haircut &amp; wash",
                                      "Wash, cut &amp; blow-dry"], ["womens-haircuts"]),
 ]
 
