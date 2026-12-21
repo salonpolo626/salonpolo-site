@@ -238,7 +238,10 @@ TEAM = [
             ("Something people might not know about you?", "“I used to drive dump trucks.”"),
         ],
         "review": ("Alexis cut my husband’s hair and did an awesome job! They also carry Kevin Murphy products, which not everyone does and it’s great to have a place nearby to get these. The salon is clean and organized. Highly recommend.", "Lauran P., Google review"),
-        "work": ("work/stylist.jpg", "Alexis shaping a guest's textured cut with shears", 1400, 1400),
+        "work": [
+            ("work/stylist.jpg", "Alexis shaping a guest's textured cut with shears", 1400, 1400),
+            ("work/alexis-scissor.jpg", "Alexis point-cutting a guest's fringe and mullet with shears", 1100, 1375),
+        ],
     },
     {
         "slug": "amber",
@@ -310,6 +313,7 @@ HENRY = {
 }
 
 WORK = [  # (file, alt, w, h, css class, inline style)
+    ("alexis-scissor-sq", "Stylist Alexis point-cutting a guest's textured fringe and mullet with shears", 1100, 1100, "big", ""),
     ("texture", "Men's textured cut with movement on top and a soft taper", 1100, 1100, "", ""),
     ("scissor", "All-scissor layered men's cut with natural movement", 1100, 1098, "", ""),
     ("amber-lather", "Stylist Amber lathering a guest's neckline for a clean razor finish on his slicked-back cut", 1100, 1100, "big", ""),
