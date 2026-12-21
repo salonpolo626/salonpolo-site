@@ -313,10 +313,10 @@ HENRY = {
 }
 
 WORK = [  # (file, alt, w, h, css class, inline style)
-    ("alexis-scissor-sq", "Stylist Alexis point-cutting a guest's textured fringe and mullet with shears", 1100, 1100, "big", ""),
+    ("amber-lather", "Stylist Amber lathering a guest's neckline for a clean razor finish on his slicked-back cut", 1100, 1100, "big", ""),
     ("texture", "Men's textured cut with movement on top and a soft taper", 1100, 1100, "", ""),
     ("scissor", "All-scissor layered men's cut with natural movement", 1100, 1098, "", ""),
-    ("amber-lather", "Stylist Amber lathering a guest's neckline for a clean razor finish on his slicked-back cut", 1100, 1100, "big", ""),
+    ("alexis-scissor-sq", "Stylist Alexis point-cutting a guest's textured fringe and mullet with shears", 1100, 1100, "big", ""),
     ("beyond", "Profile of a tailored men's cut with length left at the back", 825, 825, "", ""),
     ("fade", "Profile of a short men's cut with a skin fade and textured top", 796, 1100, "", "object-position: 50% 32%"),
     ("shave", "Barber detailing a guest's beard line with a straight razor", 1400, 1400, "big", ""),
