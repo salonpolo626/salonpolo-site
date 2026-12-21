@@ -316,6 +316,7 @@ WORK = [  # (file, alt, w, h, css class, inline style)
     ("waves", "Men's medium-length cut with natural waves swept back", 1100, 1100, "", ""),
     ("mullet", "Profile of a textured modern mullet with a taper fade", 1100, 1100, "", ""),
     ("pixie", "Short silver pixie cut with soft texture on top", 1100, 1100, "", ""),
+    ("amber-pixie", "Profile of a short platinum pixie cut with soft, piecey texture and a tapered side", 1100, 1100, "big", ""),
     ("wavy", "Men's textured cut with natural waves and a soft, longer back", 700, 1490, "tall", "object-position: 50% 0%"),
     ("fringe", "Profile of a short textured men's cut with a taper fade and trimmed beard", 1100, 1100, "", ""),
     ("slick", "Slicked-back men's cut with a tapered side and full beard", 1100, 1100, "", ""),
