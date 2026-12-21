@@ -27,8 +27,8 @@
 /* One-day notices: the pop-up shows only on the dates listed below (Annapolis time), then switches itself off. */
 (function () {
   var DATES = {
-    "2026-12-21": "Monday, December 21",
-    "2026-12-28": "Monday, December 28"
+    "2026-12-21": ["Monday, December 21", "10 AM \u2013 7 PM"],
+    "2026-12-28": ["Monday, December 28", "10 AM \u2013 7 PM"]
   };
   var today;
   try {
@@ -45,7 +45,8 @@
       ".sp-notice__card{position:relative;width:100%;max-width:520px;background:var(--wall,#FBFAF8);color:var(--ink,#111);text-align:center;padding:56px 32px 40px;border:1px solid var(--ink,#111)}" +
       ".sp-notice__eyebrow{font-family:var(--body,sans-serif);font-size:.72rem;letter-spacing:.26em;text-transform:uppercase;color:var(--oak,#8C6A4B);margin:0 0 18px}" +
       ".sp-notice__title{font-family:var(--display,serif);font-weight:400;font-size:clamp(2.6rem,9vw,3.6rem);line-height:1.02;margin:0}" +
-      ".sp-notice__date{font-family:var(--display,serif);font-style:italic;font-size:clamp(1.3rem,4.5vw,1.7rem);margin:14px 0 30px;color:var(--ink,#111)}" +
+      ".sp-notice__date{font-family:var(--display,serif);font-style:italic;font-size:clamp(1.3rem,4.5vw,1.7rem);margin:14px 0 8px;color:var(--ink,#111)}" +
+      ".sp-notice__hours{font-family:var(--body,sans-serif);font-size:.85rem;letter-spacing:.2em;text-transform:uppercase;font-weight:500;margin:0 0 30px}" +
       ".sp-notice__rule{width:48px;height:1px;background:var(--ink,#111);margin:0 auto 30px;border:0}" +
       ".sp-notice__actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}" +
       ".sp-notice__close{position:absolute;top:10px;right:12px;width:44px;height:44px;border:0;background:none;font-size:30px;line-height:1;cursor:pointer;color:var(--ink,#111)}" +
@@ -63,7 +64,8 @@
         '<button class="sp-notice__close" type="button" aria-label="Close">&times;</button>' +
         '<p class="sp-notice__eyebrow">Special holiday hours</p>' +
         '<h2 class="sp-notice__title" id="sp-notice-title">We\u2019re open today</h2>' +
-        '<p class="sp-notice__date">' + DATES[today] + '</p>' +
+        '<p class="sp-notice__date">' + DATES[today][0] + '</p>' +
+        '<p class="sp-notice__hours">' + DATES[today][1] + '</p>' +
         '<hr class="sp-notice__rule">' +
         '<div class="sp-notice__actions">' +
           '<a class="btn" href="https://phorest.com/book/salons/salonpolobarbershop" target="_blank" rel="noopener">Book now</a>' +
