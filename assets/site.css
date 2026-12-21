@@ -265,6 +265,8 @@ footer .wrap { align-items: center;  display: flex; flex-wrap: wrap; gap: 10px 3
 .pull figcaption { margin-top: 14px; font-size: .85rem; color: var(--mute); }
 .inline-shot { margin: 0; }
 .inline-shot img { display: block; width: 100%; height: auto; }
+.inline-shot.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+@media (max-width: 560px) { .inline-shot.pair { grid-template-columns: 1fr; } }
 
 /* FAQ */
 .faq details { border-top: 1px solid var(--rule); padding-block: 18px; }

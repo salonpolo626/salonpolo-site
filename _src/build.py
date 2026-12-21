@@ -265,7 +265,10 @@ TEAM = [
             ("Mountains, beach, or music festival?", "“Definitely a music festival… but I’d happily go to one on the beach with mountains in the background!”"),
         ],
         "review": ("Amber did an amazing job! She is great at knowing what would look best for me and suggesting how to style it.", "Peter S., Google review"),
-        "work": ("work/amber-guest.jpg", "Amber smiling beside a guest after styling his textured mullet", 1100, 1100),
+        "work": [
+            ("work/amber-guest.jpg", "Amber smiling beside a guest after styling his textured mullet", 1100, 1100),
+            ("work/amber-pixie.jpg", "Profile of a short platinum pixie cut with soft, piecey texture and a tapered side, by Amber", 1100, 1100),
+        ],
     },
     {
         "slug": "colette",
@@ -995,9 +998,11 @@ def build_person(t):
       <dl class="qa" style="margin-top:20px">{rows}</dl>'''
     work = ""
     if t["work"]:
-        f, alt, w, h = t["work"]
+        shots = t["work"] if isinstance(t["work"], list) else [t["work"]]
+        imgs = "".join(f'<img src="{R}assets/img/{f}" alt="{alt}" width="{w}" height="{h}" loading="lazy" decoding="async">' for f, alt, w, h in shots)
+        cls = "inline-shot pair" if len(shots) > 1 else "inline-shot"
         work = f'''
-      <figure class="inline-shot" style="margin-top:40px"><img src="{R}assets/img/{f}" alt="{alt}" width="{w}" height="{h}" loading="lazy" decoding="async"></figure>'''
+      <figure class="{cls}" style="margin-top:40px">{imgs}</figure>'''
     others = "\n".join(chair_card(R, o) for o in TEAM if o["slug"] != t["slug"])
     body = f'''<header class="phead">
   <div class="wrap">
