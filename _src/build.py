@@ -296,7 +296,10 @@ TEAM = [
             ("Off the clock", "Time with her family, especially her twin brother, her dog, and walking shelter dogs at the SPCA."),
         ],
         "review": ("Colette is very professional and keeps attention to detail definitely recommend!", "Scott, Google review"),
-        "work": ("work/colette.jpg", "Colette finishing a short fade on a smiling guest", 1600, 800),
+        "work": [
+            ("work/colette.jpg", "Colette finishing a short fade on a smiling guest", 1600, 800),
+            ("work/colette-razor.jpg", "Colette shaping a guest's beard with a straight razor during a hot lather shave", 1100, 1375),
+        ],
     },
 ]
 TM = {t["slug"]: t for t in TEAM}
@@ -322,6 +325,7 @@ WORK = [  # (file, alt, w, h, css class, inline style)
     ("fringe", "Profile of a short textured men's cut with a taper fade and trimmed beard", 1100, 1100, "", ""),
     ("slick", "Slicked-back men's cut with a tapered side and full beard", 1100, 1100, "", ""),
     ("crop", "Short textured crop with choppy layers and a soft fringe", 1100, 1100, "", ""),
+    ("colette-razor", "Barber Colette giving a guest a straight-razor beard shave with a hot lather finish", 1100, 1375, "big", "object-position: 50% 10%"),
     ("stylist", "Alexis shaping a guest's textured cut with shears", 1400, 1400, "big", ""),
     ("colette", "Barber Colette finishing a short fade on a smiling guest", 1600, 800, "wide", ""),
 ]
@@ -1001,7 +1005,8 @@ def build_person(t):
     if t["work"]:
         shots = t["work"] if isinstance(t["work"], list) else [t["work"]]
         imgs = "".join(f'<img src="{R}assets/img/{f}" alt="{alt}" width="{w}" height="{h}" loading="lazy" decoding="async">' for f, alt, w, h in shots)
-        cls = "inline-shot pair" if len(shots) > 1 else "inline-shot"
+        same = len({round(w / h, 2) for _, _, w, h in shots}) == 1
+        cls = "inline-shot pair" if len(shots) > 1 and same else ("inline-shot stack" if len(shots) > 1 else "inline-shot")
         work = f'''
       <figure class="{cls}" style="margin-top:40px">{imgs}</figure>'''
     others = "\n".join(chair_card(R, o) for o in TEAM if o["slug"] != t["slug"])
