@@ -24,14 +24,18 @@
   });
 })();
 
-/* One-day notice: shows a pop-up only on the date below (Annapolis time), then switches itself off. */
+/* One-day notices: the pop-up shows only on the dates listed below (Annapolis time), then switches itself off. */
 (function () {
-  var SHOW_ON = "2026-12-21";
+  var DATES = {
+    "2026-12-21": "Monday, December 21",
+    "2026-12-28": "Monday, December 28"
+  };
   var today;
   try {
     today = new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
   } catch (e) { return; }
-  if (today !== SHOW_ON) return;
+  if (!DATES[today]) return;
+  var SHOW_ON = today;
   try { if (sessionStorage.getItem("sp-notice-" + SHOW_ON)) return; } catch (e) {}
 
   function show() {
@@ -59,7 +63,7 @@
         '<button class="sp-notice__close" type="button" aria-label="Close">&times;</button>' +
         '<p class="sp-notice__eyebrow">Special holiday hours</p>' +
         '<h2 class="sp-notice__title" id="sp-notice-title">We\u2019re open today</h2>' +
-        '<p class="sp-notice__date">Monday, December 21</p>' +
+        '<p class="sp-notice__date">' + DATES[today] + '</p>' +
         '<hr class="sp-notice__rule">' +
         '<div class="sp-notice__actions">' +
           '<a class="btn" href="https://phorest.com/book/salons/salonpolobarbershop" target="_blank" rel="noopener">Book now</a>' +
