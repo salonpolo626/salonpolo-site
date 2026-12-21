@@ -321,7 +321,7 @@ WORK = [  # (file, alt, w, h, css class, inline style)
     ("fringe", "Profile of a short textured men's cut with a taper fade and trimmed beard", 1100, 1100, "", ""),
     ("slick", "Slicked-back men's cut with a tapered side and full beard", 1100, 1100, "", ""),
     ("crop", "Short textured crop with choppy layers and a soft fringe", 1100, 1100, "", ""),
-    ("amber", "Stylist Amber smiling as she finishes a guest's slicked-back cut", 1100, 1100, "", ""),
+    ("amber-lather", "Stylist Amber lathering a guest's neckline for a clean razor finish on his slicked-back cut", 1100, 1100, "", ""),
     ("stylist", "Alexis shaping a guest's textured cut with shears", 1400, 1400, "big", ""),
     ("colette", "Barber Colette finishing a short fade on a smiling guest", 1600, 800, "wide", ""),
 ]
