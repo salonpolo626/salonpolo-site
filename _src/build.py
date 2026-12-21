@@ -309,6 +309,7 @@ HENRY = {
 WORK = [  # (file, alt, w, h, css class, inline style)
     ("texture", "Men's textured cut with movement on top and a soft taper", 1100, 1100, "", ""),
     ("scissor", "All-scissor layered men's cut with natural movement", 1100, 1098, "", ""),
+    ("amber-lather", "Stylist Amber lathering a guest's neckline for a clean razor finish on his slicked-back cut", 1100, 1100, "big", ""),
     ("beyond", "Profile of a tailored men's cut with length left at the back", 825, 825, "", ""),
     ("fade", "Profile of a short men's cut with a skin fade and textured top", 796, 1100, "", "object-position: 50% 32%"),
     ("shave", "Barber detailing a guest's beard line with a straight razor", 1400, 1400, "big", ""),
@@ -316,12 +317,11 @@ WORK = [  # (file, alt, w, h, css class, inline style)
     ("waves", "Men's medium-length cut with natural waves swept back", 1100, 1100, "", ""),
     ("mullet", "Profile of a textured modern mullet with a taper fade", 1100, 1100, "", ""),
     ("pixie", "Short silver pixie cut with soft texture on top", 1100, 1100, "", ""),
-    ("amber-pixie", "Profile of a short platinum pixie cut with soft, piecey texture and a tapered side", 1100, 1100, "big", ""),
+    ("amber-pixie", "Profile of a short platinum pixie cut with soft, piecey texture and a tapered side", 1100, 1100, "", ""),
     ("wavy", "Men's textured cut with natural waves and a soft, longer back", 700, 1490, "tall", "object-position: 50% 0%"),
     ("fringe", "Profile of a short textured men's cut with a taper fade and trimmed beard", 1100, 1100, "", ""),
     ("slick", "Slicked-back men's cut with a tapered side and full beard", 1100, 1100, "", ""),
     ("crop", "Short textured crop with choppy layers and a soft fringe", 1100, 1100, "", ""),
-    ("amber-lather", "Stylist Amber lathering a guest's neckline for a clean razor finish on his slicked-back cut", 1100, 1100, "", ""),
     ("stylist", "Alexis shaping a guest's textured cut with shears", 1400, 1400, "big", ""),
     ("colette", "Barber Colette finishing a short fade on a smiling guest", 1600, 800, "wide", ""),
 ]
