@@ -1063,9 +1063,16 @@ def build_person(t):
 
 FAQ = [
     ("How do I book an appointment?", f"Book online through our booking page, where you can choose your stylist or barber and see available times, or call us at {PHONE_DISPLAY}."),
+    ("Do you take walk-ins?", "Yes, always. Booking online is the best way to get the time and person you want."),
+    ("How much is a haircut?", "Prices depend on the service and who you book with. You'll see the price for each service on our online booking page."),
+    ("How long does a haircut take?", "Most cuts take about 30 minutes. Skin fades and our Long Haircut & Wash take about 45."),
+    ("Does my haircut include a wash?", "Short and medium cuts don't, but you can add a wash, which takes about 15 extra minutes. Our Long Haircut & Wash includes it."),
+    ("I don't want a typical barbershop cut. Can you help?", "Yes. We're known for tailored scissor cuts with shape and texture, and we do clean fades and tapers too."),
+    ("Is Henry taking new guests?", "Not right now. Alexis, Amber and Colette are all welcoming new guests."),
     ("What is your cancellation policy?", f"Please cancel or reschedule at least 24 hours before your appointment, using the link in your confirmation email and text or by calling {PHONE_DISPLAY}. After two no-call, no-shows, you will no longer be able to book future appointments."),
     ("What are your hours?", "Tuesday to Friday, 10 AM to 7 PM, and Saturday, 9 AM to 2 PM. We're closed Sunday and Monday."),
     ("Where are you located?", f"Salon Polo & Barbershop is at {STREET}, {CITY}, {REGION} {ZIP}."),
+    ("Where do I park?", "We have a free parking lot right at the salon. It's shared with other businesses and can get busy at times, so give yourself a few extra minutes."),
     ("Who does hot towel shaves?", "Hot towel shaves and head shaves are done by Colette, our licensed barber."),
     ("What products do you use?", "We use and carry Kevin Murphy hair and grooming products."),
 ]
@@ -1077,7 +1084,8 @@ def build_contact():
     crumbs = [("Home", ""), ("Visit & Contact", path)]
     hours_rows = "\n".join(
         f'        <tr{" class=\"closed\"" if not s else ""}><td>{d}</td><td>{"Closed" if not s else hours_short(s)}</td></tr>' for d, s in HOURS)
-    faq = "\n".join(f"      <details><summary>{q}</summary><p>{a}</p></details>" for q, a in FAQ)
+    book_link = f'<a href="{BOOK}" target="_blank" rel="noopener">online booking page</a>'
+    faq = "\n".join(f"      <details><summary>{q}</summary><p>{a.replace('online booking page', book_link)}</p></details>" for q, a in FAQ)
     body = f'''<header class="phead">
   <div class="wrap">
     {crumbs_html(R, crumbs)}
